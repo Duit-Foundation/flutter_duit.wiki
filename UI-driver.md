@@ -1,6 +1,3 @@
-## UI driver
-
-
 The driver is the link between the server and the UI. UIDriver is an interface that provides state management of the driver-associated view and interaction with the server via the Action API and in accordance with transport settings.
 
 ```dart
