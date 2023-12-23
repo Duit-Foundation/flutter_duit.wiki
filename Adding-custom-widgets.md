@@ -1,4 +1,15 @@
-## DUITRegistry
+## Pre-Requirements
+
+Install duit_kernel - a core library that contains the interfaces that will need to be implemented to connect the custom widget 
+
+
+```
+flutter pub add duit_kernel
+```
+
+
+## DuitRegistry
+
 Adding custom widgets is done using the DUITRegistry class. This class implements a number of methods, but only one can be used correctly on the client side - register.
 
 ```dart
