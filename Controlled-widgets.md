@@ -1,6 +1,8 @@
 ## Introduction
 The Duit framework provides users with the opportunity not only to create and update application UI from the server side, but also to dynamically update the properties of specific widgets. This is achieved because duit widgets implement a concept called "controlled widgets". This means that a widget whose `controlled` property was set to `true` can be updated from the server side (more precisely, its properties - attributes) are updated.
 
+To improve performance, widgets are uncontrolled by default. They inherit from **StatelessWidget** and do not create additional overhead. But some widgets (for example **Checkbox** or **TextFeield**) are always `сontrolled=true` (see this in [list of supported widgets](https://github.com/lesleysin/flutter_duit/wiki/List-of-supported-widgets)).
+
 ## Description of the update process
 The process of initializing a tree of duit widgets, receiving and processing an update (or other event) is as follows:
 1. Establishing a connection to the server using transport
